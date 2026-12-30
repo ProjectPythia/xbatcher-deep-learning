@@ -717,94 +717,42 @@ dl.xr-attrs {
   filter: none;
   stroke-width: 0;
 }
-</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 81kB
-Dimensions:        (x: 10, y: 10, time: 50)
+</style><pre class='xr-text-repr-fallback'>&lt;xarray.DataArray (band: 1, y: 3600, x: 3600)&gt; Size: 104MB
+array([[[0.23102867, 0.23608769, 0.23988196, ..., 0.10581788,
+         0.10961214, 0.11298482],
+        [0.23229342, 0.2386172 , 0.24283305, ..., 0.11045531,
+         0.11340641, 0.1163575 ],
+        [0.23102867, 0.23819562, 0.24325464, ..., 0.11467116,
+         0.1163575 , 0.11804384],
+        ...,
+        [0.00252951, 0.00252951, 0.00252951, ..., 0.03752108,
+         0.03625632, 0.03752108],
+        [0.00252951, 0.00252951, 0.00252951, ..., 0.03625632,
+         0.03499157, 0.03878583],
+        [0.0029511 , 0.0029511 , 0.0029511 , ..., 0.03667791,
+         0.03625632, 0.04005059]]], shape=(1, 3600, 3600))
 Coordinates:
-  * x              (x) int64 80B 0 1 2 3 4 5 6 7 8 9
-  * y              (y) int64 80B 0 1 2 3 4 5 6 7 8 9
-  * time           (time) int64 400B 0 1 2 3 4 5 6 7 ... 42 43 44 45 46 47 48 49
-Data variables:
-    temperature    (x, y, time) float64 40kB 0.6526 0.8013 ... 0.3041 0.611
-    precipitation  (x, y, time) float64 40kB 0.00327 0.6632 ... 0.9794 0.39</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-2eaad896-65c7-4bf2-9fad-f978ea61f0ff' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-2eaad896-65c7-4bf2-9fad-f978ea61f0ff' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>x</span>: 10</li><li><span class='xr-has-index'>y</span>: 10</li><li><span class='xr-has-index'>time</span>: 50</li></ul></div></li><li class='xr-section-item'><input id='section-fcc0ab3c-75d1-415b-85bd-55be5e84ec6f' class='xr-section-summary-in' type='checkbox' checked /><label for='section-fcc0ab3c-75d1-415b-85bd-55be5e84ec6f' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-0d6f7ac6-8e76-4975-ac86-bab74ce3d049' class='xr-all-attrs-in' type='checkbox' disabled><label for='attrs-all-0d6f7ac6-8e76-4975-ac86-bab74ce3d049' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-d17639a7-38f7-46f0-ba17-2f1312a7f96c' class='xr-all-data-in' type='checkbox'><label for='data-all-d17639a7-38f7-46f0-ba17-2f1312a7f96c' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>x</span></div><div class='xr-var-dims'>(x)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>0 1 2 3 4 5 6 7 8 9</div><input id='attrs-43d993fd-f410-46cb-ad9c-e721c0cb69fd' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-43d993fd-f410-46cb-ad9c-e721c0cb69fd' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-806df4ee-7e05-4239-b51b-5d3e53d29c3f' class='xr-var-data-in' type='checkbox'><label for='data-806df4ee-7e05-4239-b51b-5d3e53d29c3f' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>y</span></div><div class='xr-var-dims'>(y)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>0 1 2 3 4 5 6 7 8 9</div><input id='attrs-dfc541df-6624-440b-a432-da4b0105739b' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-dfc541df-6624-440b-a432-da4b0105739b' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-ef087357-78b1-4494-b7af-8cfb0768e455' class='xr-var-data-in' type='checkbox'><label for='data-ef087357-78b1-4494-b7af-8cfb0768e455' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>time</span></div><div class='xr-var-dims'>(time)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>0 1 2 3 4 5 6 ... 44 45 46 47 48 49</div><input id='attrs-6e803ebb-e454-4da3-9f5e-93228a09746b' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-6e803ebb-e454-4da3-9f5e-93228a09746b' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a016fa68-3e3b-4b0b-8ecb-501d0d292d64' class='xr-var-data-in' type='checkbox'><label for='data-a016fa68-3e3b-4b0b-8ecb-501d0d292d64' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
-       18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
-       36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49])</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-03980c0a-b15e-4250-a63a-05ea3e709764' class='xr-section-summary-in' type='checkbox' checked /><label for='section-03980c0a-b15e-4250-a63a-05ea3e709764' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-0a3cb8c6-68fc-4d4c-add6-2ff4eb235b2c' class='xr-all-attrs-in' type='checkbox' disabled><label for='attrs-all-0a3cb8c6-68fc-4d4c-add6-2ff4eb235b2c' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-2c05333f-ee26-4c2f-afed-c8f636930004' class='xr-all-data-in' type='checkbox'><label for='data-all-2c05333f-ee26-4c2f-afed-c8f636930004' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>temperature</span></div><div class='xr-var-dims'>(x, y, time)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.6526 0.8013 ... 0.3041 0.611</div><input id='attrs-55d8d138-736e-4d6b-baec-90daa9d64839' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-55d8d138-736e-4d6b-baec-90daa9d64839' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-6fa8151f-30e0-453b-a314-59b3453b17bd' class='xr-var-data-in' type='checkbox'><label for='data-6fa8151f-30e0-453b-a314-59b3453b17bd' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([[[0.65257826, 0.80126758, 0.09254387, ..., 0.63277955,
-         0.88121426, 0.43600755],
-        [0.66729076, 0.87332281, 0.17364899, ..., 0.04570551,
-         0.54292855, 0.11727491],
-        [0.21780068, 0.77050861, 0.84540432, ..., 0.84683965,
-         0.10817611, 0.16641119],
+  * band         (band) int64 8B 1
+  * y            (y) float64 29kB 48.0 48.0 48.0 48.0 ... 47.0 47.0 47.0 47.0
+  * x            (x) float64 29kB -124.0 -124.0 -124.0 ... -123.0 -123.0 -123.0
+    spatial_ref  int64 8B 0
+Attributes:
+    Band_1:         Band 1
+    AREA_OR_POINT:  Area
+    scale_factor:   1.0
+    add_offset:     0.0
+    long_name:      Band 1</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.DataArray</div><div class='xr-obj-name'></div><ul class='xr-dim-list'><li><span class='xr-has-index'>band</span>: 1</li><li><span class='xr-has-index'>y</span>: 3600</li><li><span class='xr-has-index'>x</span>: 3600</li></ul></div><ul class='xr-sections'><li class='xr-section-item'><div class='xr-array-wrap'><input id='section-c1fa6ea4-b257-467e-83cd-ecc61e973738' class='xr-array-in' type='checkbox' checked><label for='section-c1fa6ea4-b257-467e-83cd-ecc61e973738' title='Show/hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-array-preview xr-preview'><span>0.231 0.2361 0.2399 0.2437 0.2462 ... 0.0371 0.03668 0.03626 0.04005</span></div><div class='xr-array-data'><pre>array([[[0.23102867, 0.23608769, 0.23988196, ..., 0.10581788,
+         0.10961214, 0.11298482],
+        [0.23229342, 0.2386172 , 0.24283305, ..., 0.11045531,
+         0.11340641, 0.1163575 ],
+        [0.23102867, 0.23819562, 0.24325464, ..., 0.11467116,
+         0.1163575 , 0.11804384],
         ...,
-        [0.36591469, 0.87827351, 0.86421871, ..., 0.61658141,
-         0.2057678 , 0.34561376],
-        [0.74287296, 0.59740177, 0.6688477 , ..., 0.46281993,
-         0.4883722 , 0.54314108],
-        [0.98098042, 0.51137023, 0.980642  , ..., 0.83970235,
-         0.84705104, 0.06083757]],
-
-       [[0.52789646, 0.65241689, 0.44313115, ..., 0.79565445,
-         0.60718717, 0.3806747 ],
-        [0.54379028, 0.35329944, 0.99965808, ..., 0.11974714,
-         0.85174188, 0.77599361],
-        [0.99766161, 0.76398576, 0.26644181, ..., 0.28425538,
-         0.43395093, 0.20198067],
-...
-        [0.04750587, 0.39993297, 0.43064925, ..., 0.95355721,
-         0.60736979, 0.81045029],
-        [0.70338878, 0.35802123, 0.39666309, ..., 0.09832919,
-         0.85500676, 0.94395158],
-        [0.10709634, 0.29427857, 0.6188808 , ..., 0.68358149,
-         0.11692523, 0.18014591]],
-
-       [[0.74672014, 0.97738008, 0.73349242, ..., 0.75154616,
-         0.20867087, 0.5333957 ],
-        [0.25121501, 0.47547075, 0.85205958, ..., 0.89714539,
-         0.16297758, 0.52951085],
-        [0.42336036, 0.57731307, 0.35803449, ..., 0.20235513,
-         0.2686838 , 0.98509555],
-        ...,
-        [0.26871857, 0.36495369, 0.7007754 , ..., 0.80464749,
-         0.7773719 , 0.45522249],
-        [0.41438168, 0.00128266, 0.36232352, ..., 0.25731459,
-         0.00851711, 0.49539445],
-        [0.40188915, 0.84009963, 0.14736708, ..., 0.12216679,
-         0.30407171, 0.61104303]]], shape=(10, 10, 50))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>precipitation</span></div><div class='xr-var-dims'>(x, y, time)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.00327 0.6632 ... 0.9794 0.39</div><input id='attrs-78ab08f9-6fb2-47cd-b394-b4ec9765b4d4' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-78ab08f9-6fb2-47cd-b394-b4ec9765b4d4' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-f9e04d19-9d1e-4b97-8abb-7e7a969e073f' class='xr-var-data-in' type='checkbox'><label for='data-f9e04d19-9d1e-4b97-8abb-7e7a969e073f' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([[[0.00326968, 0.66318704, 0.58925555, ..., 0.95945027,
-         0.40128338, 0.30676371],
-        [0.95489295, 0.57939309, 0.27088561, ..., 0.96981027,
-         0.87934761, 0.2345649 ],
-        [0.17267397, 0.67589032, 0.31103824, ..., 0.62469762,
-         0.12012002, 0.25415197],
-        ...,
-        [0.1503815 , 0.43383441, 0.60738986, ..., 0.28006121,
-         0.00515511, 0.42859941],
-        [0.42799583, 0.80665936, 0.81516892, ..., 0.98025227,
-         0.16902978, 0.11445513],
-        [0.11008412, 0.38847535, 0.20497432, ..., 0.56890471,
-         0.36772636, 0.72785723]],
-
-       [[0.79445641, 0.71920324, 0.99707527, ..., 0.71005602,
-         0.26498405, 0.42730299],
-        [0.92496238, 0.47519701, 0.91323329, ..., 0.42719803,
-         0.06388964, 0.2643467 ],
-        [0.66875287, 0.34341507, 0.22661858, ..., 0.26900206,
-         0.19981935, 0.26755383],
-...
-        [0.12810349, 0.1701476 , 0.44180298, ..., 0.91040176,
-         0.56632085, 0.61176214],
-        [0.07846829, 0.78243221, 0.78580131, ..., 0.71510748,
-         0.1259609 , 0.26594252],
-        [0.0318185 , 0.0333882 , 0.28918982, ..., 0.31080352,
-         0.6539526 , 0.46942559]],
-
-       [[0.57784362, 0.45119426, 0.46736333, ..., 0.90716619,
-         0.52606206, 0.8148096 ],
-        [0.3432995 , 0.38092132, 0.87156342, ..., 0.15533992,
-         0.7552158 , 0.77775523],
-        [0.25535812, 0.56373823, 0.36050772, ..., 0.15607506,
-         0.4492013 , 0.08709724],
-        ...,
-        [0.19717117, 0.79515481, 0.68681241, ..., 0.95414525,
-         0.4177137 , 0.6636695 ],
-        [0.95881118, 0.75641075, 0.28369691, ..., 0.56403745,
-         0.56062728, 0.07932143],
-        [0.20629806, 0.54248577, 0.88697031, ..., 0.84039709,
-         0.97943085, 0.38995385]]], shape=(10, 10, 50))</pre></div></li></ul></div></li></ul></div></div>
+        [0.00252951, 0.00252951, 0.00252951, ..., 0.03752108,
+         0.03625632, 0.03752108],
+        [0.00252951, 0.00252951, 0.00252951, ..., 0.03625632,
+         0.03499157, 0.03878583],
+        [0.0029511 , 0.0029511 , 0.0029511 , ..., 0.03667791,
+         0.03625632, 0.04005059]]], shape=(1, 3600, 3600))</pre></div></div></li><li class='xr-section-item'><input id='section-a0eb338f-36f8-4203-b133-a733f101ff71' class='xr-section-summary-in' type='checkbox' checked /><label for='section-a0eb338f-36f8-4203-b133-a733f101ff71' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(4)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-27371d98-31b7-4a25-8056-5892be2f9d8a' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-27371d98-31b7-4a25-8056-5892be2f9d8a' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-752c7247-a8f5-4add-8636-9d82424fbab8' class='xr-all-data-in' type='checkbox'><label for='data-all-752c7247-a8f5-4add-8636-9d82424fbab8' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>band</span></div><div class='xr-var-dims'>(band)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>1</div><input id='attrs-87077e20-194b-41a2-a4c2-4d26e9807bdf' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-87077e20-194b-41a2-a4c2-4d26e9807bdf' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-3c3a0d95-5256-4b6f-9bcc-032124995880' class='xr-var-data-in' type='checkbox'><label for='data-3c3a0d95-5256-4b6f-9bcc-032124995880' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([1])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>y</span></div><div class='xr-var-dims'>(y)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>48.0 48.0 48.0 ... 47.0 47.0 47.0</div><input id='attrs-d48e79da-df97-4321-94a9-e74bc317d091' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-d48e79da-df97-4321-94a9-e74bc317d091' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-4621c203-405c-4267-883e-f1e77baefb5d' class='xr-var-data-in' type='checkbox'><label for='data-4621c203-405c-4267-883e-f1e77baefb5d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([48.      , 47.999722, 47.999444, ..., 47.000833, 47.000556, 47.000278],
+      shape=(3600,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>x</span></div><div class='xr-var-dims'>(x)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-124.0 -124.0 ... -123.0 -123.0</div><input id='attrs-cf005c72-8c2f-4e45-93d7-be42e85d7108' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-cf005c72-8c2f-4e45-93d7-be42e85d7108' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-09dc521b-b4ad-4250-8570-14043a5e75db' class='xr-var-data-in' type='checkbox'><label for='data-09dc521b-b4ad-4250-8570-14043a5e75db' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([-124.      , -123.999722, -123.999444, ..., -123.000833, -123.000556,
+       -123.000278], shape=(3600,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>spatial_ref</span></div><div class='xr-var-dims'>()</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>0</div><input id='attrs-20c52800-55ae-4223-853e-eb4ba1652be5' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-20c52800-55ae-4223-853e-eb4ba1652be5' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7f35448a-a785-4ac9-bcad-390aba5013ef' class='xr-var-data-in' type='checkbox'><label for='data-7f35448a-a785-4ac9-bcad-390aba5013ef' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>crs_wkt</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>semi_major_axis</span></dt><dd>6378137.0</dd><dt><span>semi_minor_axis</span></dt><dd>6356752.314245179</dd><dt><span>inverse_flattening</span></dt><dd>298.257223563</dd><dt><span>reference_ellipsoid_name</span></dt><dd>WGS 84</dd><dt><span>longitude_of_prime_meridian</span></dt><dd>0.0</dd><dt><span>prime_meridian_name</span></dt><dd>Greenwich</dd><dt><span>geographic_crs_name</span></dt><dd>WGS 84</dd><dt><span>horizontal_datum_name</span></dt><dd>World Geodetic System 1984</dd><dt><span>grid_mapping_name</span></dt><dd>latitude_longitude</dd><dt><span>spatial_ref</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>GeoTransform</span></dt><dd>-124.000138888889 0.000277777777777778 0.0 48.0001388888889 0.0 -0.000277777777777778</dd></dl></div><div class='xr-var-data'><pre>array(0)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-c8aaa127-697c-47d4-a75d-53753573e074' class='xr-section-summary-in' type='checkbox' checked /><label for='section-c8aaa127-697c-47d4-a75d-53753573e074' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(5)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Band_1</span></dt><dd>Band 1</dd><dt><span>AREA_OR_POINT</span></dt><dd>Area</dd><dt><span>scale_factor</span></dt><dd>1.0</dd><dt><span>add_offset</span></dt><dd>0.0</dd><dt><span>long_name</span></dt><dd>Band 1</dd></dl></div></li></ul></div></div>
